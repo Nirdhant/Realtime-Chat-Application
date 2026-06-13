@@ -1,0 +1,25 @@
+# Built artifacts and outputs
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aar
+*.jar
+
+# IDE settings and cache
+.idea/
+*.iml
+.gradle/
+.kotlin/
+
+# Secrets and local configurations
+local.properties
+google-services.json
+secrets.properties
+.env
+
+# OS-specific files
+.DS_Store
+Thumbs.db
